@@ -7,3 +7,6 @@ https://github.com/jquery/jquery-migrate/blob/master/warnings.md
 https://jquery.com/upgrade-guide/3.0/#deprecated-jquery-expr-quot-quot-and-jquery-expr-filters
 
 https://code.jquery.com/ui/
+
+
+>example 9 up with problems
