@@ -9,8 +9,6 @@ https://jquery.com/upgrade-guide/3.0/#deprecated-jquery-expr-quot-quot-and-jquer
 https://code.jquery.com/ui/
 
 
->example 9 up with problems
+> example 9 up with problems
 
-
-
-> knitr check necessary; stopped at 20
+> stopped at 40
