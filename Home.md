@@ -11,6 +11,6 @@ https://code.jquery.com/ui/
 
 >example 9 up with problems
 
->012/018 datatables doesnt render at all 
+
 
 > knitr check necessary; stopped at 20
